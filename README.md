@@ -1,0 +1,1 @@
+# codificador-imagens-binarias
